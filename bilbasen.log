@@ -1,0 +1,38 @@
+Start: 2026-11-28 14:59:53 UTC
+Side 1 - 30 biler
+Bil 1 - Motorgaarden ApS - CVR: 32446248 
+Bil 2 - Kring & Nielsen ApS - CVR: 40590692 
+Bil 3 - LW Biler - CVR: 28692706 
+Antal Teslaer: 30 
+Forhandlere fundet: 3 
+CVR-numre fundet: 3 
+    biler dubletter 
+       30         0 
+[1] "2026-11-28 14:59:53 UTC"
+    carid         model pris_dkk
+4 7058397 Tesla Model 3   199900
+[1] 30
+  biler_i_alt ikke_solgte solgte
+1         651         646      5
+  prisobservationer
+1               701
+Afsluttet: 2026-11-28 15:00:26 UTC
+Start: 2026-11-28 15:28:02 UTC
+Side 1 - 30 biler
+Bil 1 - Andersen & Martini A/S - CVR: 35037209 
+Bil 2 - Motorgaarden ApS - CVR: 32446248 
+Bil 3 - Kring & Nielsen ApS - CVR: 40590692 
+Antal Teslaer: 30 
+Forhandlere fundet: 3 
+CVR-numre fundet: 3 
+    biler dubletter 
+       30         0 
+[1] "2026-11-28 15:28:02 UTC"
+    carid         model pris_dkk
+1 7058512 Tesla Model 3   199700
+[1] 30
+  biler_i_alt ikke_solgte solgte
+1         652         647      5
+  prisobservationer
+1               731
+Afsluttet: 2026-11-28 15:28:34 UTC
