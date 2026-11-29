@@ -36,3 +36,22 @@ CVR-numre fundet: 3
   prisobservationer
 1               731
 Afsluttet: 2026-11-28 15:28:34 UTC
+Start: 2026-11-29 09:00:01 UTC
+Side 1 - 30 biler
+Bil 1 - Borch Auto ApS - CVR: 45494330 
+Bil 2 - MP Biler ApS - CVR: 36543604 
+Bil 3 - Next Mobility Select - CVR: 40445765 
+Antal Teslaer: 30 
+Forhandlere fundet: 3 
+CVR-numre fundet: 3 
+    biler dubletter 
+       30         0 
+[1] "2026-11-29 09:00:02 UTC"
+    carid         model pris_dkk
+7 7058663 Tesla Model 3   165000
+[1] 30
+  biler_i_alt ikke_solgte solgte
+1         653         648      5
+  prisobservationer
+1               761
+Afsluttet: 2026-11-29 09:00:33 UTC
