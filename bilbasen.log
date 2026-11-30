@@ -55,3 +55,58 @@ CVR-numre fundet: 3
   prisobservationer
 1               761
 Afsluttet: 2026-11-29 09:00:33 UTC
+Start: 2026-11-30 09:00:02 UTC
+Side 1 - 30 biler
+Bil 1 - PreLovedCars - CVR: 43728075 
+Bil 2 - Byskov Biler ApS - CVR: 34880697 
+Bil 3 - EV-Drive ApS - CVR: 46316592 
+Bil 4 - EV-Drive ApS - CVR: 46316592 
+Bil 5 - Ejner Hessel Slagelse - CVR: 58811211 
+Bil 6 - Byens Auto - CVR: 30151976 
+Bil 7 - Globus Biler A/S - CVR: 14214178 
+Bil 8 - AUTOONE - CVR: 34464081 
+Bil 9 - AUTOONE - CVR: 34464081 
+Bil 10 - AUTOONE - CVR: 34464081 
+Bil 11 - AUTOONE - CVR: 34464081 
+Bil 12 - Motorgaarden ApS - CVR: 32446248 
+Bil 13 - LW Biler - CVR: 28692706 
+Bil 14 - AK Biler - CVR: 39200023 
+Bil 15 - JRL Biler ApS - CVR: 43207997 
+Bil 16 - Ejner Hessel A/S, Kastrup - CVR: 58811211 
+Bil 17 - Sølyst Biler ApS - CVR: 40047190 
+Bil 18 - Boss Biler ApS - CVR: 41722819 
+Bil 19 - Bayern AutoGroup Kolding A/S - CVR: 26038561 
+Bil 20 - Autopunkt.dk A/S - CVR: 29813841 
+Bil 21 - AUTOONE ApS - CVR: 38043064 
+Bil 22 - Per Christensen Automobiler - CVR: 16957895 
+Bil 23 - Sjællands Automægler - CVR: 28894376 
+Bil 24 - Thye Biler A/S - CVR: 37982741 
+Bil 25 - Bilgården Hostrup A/S - CVR: 20975245 
+Bil 26 - Autogården - CVR: 28628544 
+Bil 27 - AUTOONE ApS - CVR: 38043064 
+Bil 28 - Car House - CVR: 36427515 
+Bil 29 - Byskov Biler ApS - CVR: 34880697 
+Bil 30 - Im Auto - Salg og Eksport ApS - CVR: 44820595 
+Antal Teslaer: 30 
+Forhandlere fundet: 30 
+CVR-numre fundet: 30 
+    biler dubletter 
+       30         0 
+[1] "2026-11-30 09:00:02 UTC"
+     carid         model pris_dkk
+2  7059944 Tesla Model Y   258995
+3  7067922 Tesla Model Y   369900
+4  7067917 Tesla Model Y   379900
+12 7059793 Tesla Model Y   269900
+16 7059691 Tesla Model 3   319900
+19 7063456 Tesla Model 3   189900
+21 7063259 Tesla Model 3   159800
+26 7059351 Tesla Model 3   129800
+27 7063126 Tesla Model 3   139800
+28 7067654 Tesla Model Y   274900
+[1] 30
+  biler_i_alt ikke_solgte solgte
+1         663         658      5
+  prisobservationer
+1               791
+Afsluttet: 2026-11-30 09:06:58 UTC

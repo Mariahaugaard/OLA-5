@@ -24,7 +24,7 @@ baseurl <- paste0(
 )
 
 antal_sider <- 1      # Test på 1 side
-antal_detaljer <- 3   # Test på 3 annoncer
+antal_detaljer <- 30   # Åbn alle annoncer på den første sidde
 fil <- "OLA4_Tesla_Bilbasen_ENKEL.rds"
 
 # Start med en tom dataframe ved hver kørsel
@@ -213,7 +213,7 @@ for (i in seq_len(antal_detaljer)) {
   resultat <- tryCatch({
     
     b$Page$navigate(url = biler$link[i])
-    Sys.sleep(5)
+    Sys.sleep(10)
     
     html <- b$Runtime$evaluate(
       "document.documentElement.outerHTML",
