@@ -110,3 +110,172 @@ CVR-numre fundet: 30
   prisobservationer
 1               791
 Afsluttet: 2026-11-30 09:06:58 UTC
+Start: 2026-12-01 09:00:01 UTC
+Side 1 - 30 biler
+Bil 1 - C.A. Larsen Automobiler A/S Viby J - CVR: 28320566 
+Bil 2 - Carwine ApS - CVR: 42913642 
+Bil 3 - Ejner Hessel Ringkøbing - CVR: 58811211 
+Bil 4 - Top Biler ApS - CVR: 43270435 
+Bil 5 - Top Biler ApS - CVR: 43270435 
+Bil 6 - Zisko Automobiler ApS - CVR: 43471880 
+Bil 7 - LW Biler - CVR: 28692706 
+Bil 8 - LW Biler - CVR: 28692706 
+Bil 9 - 3S bilsalg ApS - CVR: 40584072 
+Bil 10 - NA - CVR: NA 
+Bil 11 - Zisko Automobiler ApS - CVR: 43471880 
+Bil 12 - NA - CVR: NA 
+Fejl ved bil 13 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Fejl ved bil 14 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Fejl ved bil 15 : Chromote: timed out waiting for response to command Page.navigate 
+Bil 16 - Ramsdal Biler ApS - CVR: 39683091 
+Fejl ved bil 17 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Fejl ved bil 18 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 19 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 20 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 21 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 22 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 23 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 24 : Chromote: timed out waiting for response to command Page.navigate 
+Bil 25 - Andersen & Martini A/S - CVR: 35037209 
+Fejl ved bil 26 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 27 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 28 : Chromote: timed out waiting for response to command Page.navigate 
+Bil 29 - NA - CVR: NA 
+Bil 30 - Avibiler ApS - CVR: 43794655 
+Antal Teslaer: 30 
+Forhandlere fundet: 13 
+CVR-numre fundet: 13 
+    biler dubletter 
+       30         0 
+[1] "2026-12-01 09:00:02 UTC"
+     carid         model pris_dkk
+4  7061055 Tesla Model 3   144990
+5  7061052 Tesla Model 3   164990
+7  7068777 Tesla Model Y   229900
+8  7068776 Tesla Model Y   224900
+9  7061025 Tesla Model Y   289900
+10 7061021 Tesla Model Y   392900
+12 7060857 Tesla Model Y   289995
+13 7060847 Tesla Model Y   249900
+14 7068646 Tesla Model 3   294900
+16 7068618 Tesla Model 3   244995
+19 7068586 Tesla Model 3   315000
+28 7068339 Tesla Model 3   369990
+[1] 30
+  biler_i_alt ikke_solgte solgte
+1         675         670      5
+  prisobservationer
+1               821
+Afsluttet: 2026-12-01 09:08:35 UTC
+Start: 2026-12-02 09:00:01 UTC
+Side 1 - 30 biler
+Bil 1 - P. Christensen - CVR: 80493215 
+Bil 2 - Kraft Biler A/S - CVR: 28859309 
+Bil 3 - Ejner Hessel Roskilde - CVR: 58811211 
+Bil 4 - Bilhuset Elmer A/S - CVR: 18454033 
+Bil 5 - LW Biler - CVR: 28692706 
+Bil 6 - Novicar ApS - CVR: 46766504 
+Bil 7 - LW Biler - CVR: 28692706 
+Bil 8 - Zisko Automobiler ApS - CVR: 43471880 
+Fejl ved bil 9 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Bil 10 - Aunsbjerg Odense A/S - CVR: 18628139 
+Bil 11 - KP Nissen & Søn Aarøsund A/S - CVR: 16206504 
+Bil 12 - AUTOONE ApS - CVR: 38043064 
+Bil 13 - Zisko Automobiler ApS - CVR: 43471880 
+Bil 14 - Kloster Biler ApS - CVR: 40777822 
+Bil 15 - MH Automobiler ApS - CVR: 37505757 
+Bil 16 - Car2U Aps - CVR: 39333740 
+Bil 17 - Autohuset Vestergaard A/S Personvogne - CVR: 18930579 
+Bil 18 - Per Christensen Automobiler - CVR: 16957895 
+Bil 19 - Im Auto - Salg og Eksport ApS - CVR: 44820595 
+Bil 20 - Kraft Biler A/S - CVR: 28859309 
+Bil 21 - Thye Biler A/S - CVR: 37982741 
+Bil 22 - IM Biler - CVR: 39588781 
+Bil 23 - Børge Hansen Automobiler A/S - CVR: 20137282 
+Bil 24 - S.E.J. Biler ApS - CVR: 34605513 
+Bil 25 - Lønquist Auto Aps - CVR: 38184393 
+Bil 26 - Komfort Biler A/S - CVR: 35469044 
+Bil 27 - Dragsholm Bilsalg - CVR: 25545001 
+Bil 28 - Ejner Hessel A/S - CVR: 58811211 
+Bil 29 - Karvil Biler A/S - CVR: 26172403 
+Bil 30 - Autoleth A/S - CVR: 15884045 
+Antal Teslaer: 30 
+Forhandlere fundet: 29 
+CVR-numre fundet: 29 
+    biler dubletter 
+       30         0 
+[1] "2026-12-02 09:00:02 UTC"
+     carid         model pris_dkk
+3  7069933 Tesla Model 3   334900
+6  7069859 Tesla Model Y   279900
+8  7066057 Tesla Model 3   144900
+9  7069763 Tesla Model Y   219700
+10 7069698 Tesla Model 3   279500
+11 7069687 Tesla Model 3   164900
+13 7069661 Tesla Model 3   184900
+24 7069299 Tesla Model 3   184900
+27 7069257 Tesla Model Y   284000
+30 7069193 Tesla Model 3   239900
+[1] 30
+  biler_i_alt ikke_solgte solgte
+1         685         680      5
+  prisobservationer
+1               851
+Afsluttet: 2026-12-02 09:07:12 UTC
+Start: 2026-12-03 09:00:01 UTC
+Side 1 - 30 biler
+Bil 1 - Au2cars Service ApS - CVR: 42434337 
+Bil 2 - Silkeborg Motor Co. ApS - CVR: 29399190 
+Bil 3 - Autocentralen Vejle A/S - CVR: 77552812 
+Bil 4 - Vestjysk Bilhus A/S - CVR: 29843864 
+Bil 5 - Sølyst Biler ApS - CVR: 40047190 
+Bil 6 - Ejner Hessel Slagelse - CVR: 58811211 
+Bil 7 - Kærby biler ApS - CVR: 38306073 
+Bil 8 - Kiel Automobiler ApS - CVR: 37070459 
+Bil 9 - Pedersen & Nielsen A/S Hjørring - CVR: 14854738 
+Bil 10 - Frederik Hansen Automobiler ApS - CVR: 46165616 
+Bil 11 - Andersen & Martini A/S - CVR: 35037209 
+Bil 12 - Andersen & Martini A/S - CVR: 35037209 
+Bil 13 - Flexlease.nu Odense A/S - CVR: 37777501 
+Bil 14 - AA Bilcenter ApS - CVR: 41373334 
+Fejl ved bil 15 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Fejl ved bil 16 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Bil 17 - Dragsholm Bilsalg - CVR: 25545001 
+Bil 18 - Uggerhøj Brønderslev A/S - CVR: 60227519 
+Bil 19 - PreLovedCars - CVR: 43728075 
+Bil 20 - Andersen Biler A/S - Herlev - CVR: 17694707 
+Bil 21 - Jens Fisker Automobiler A/S - CVR: 30546849 
+Bil 22 - Andersen Biler A/S - Roskilde - CVR: 17694707 
+Bil 23 - LJ Biler A/S - CVR: 30721853 
+Bil 24 - CARCLUB A/S - Kolding - CVR: 32358942 
+Bil 25 - Holmebiler - CVR: 32299733 
+Bil 26 - Green Garage - CVR: 42504505 
+Bil 27 - Dragsholm Bilsalg - CVR: 25545001 
+Bil 28 - Donica Biler ApS - CVR: 41841591 
+Bil 29 - Donica Biler ApS - CVR: 41841591 
+Bil 30 - Ring Biler ApS - CVR: 18673339 
+Antal Teslaer: 30 
+Forhandlere fundet: 28 
+CVR-numre fundet: 28 
+    biler dubletter 
+       30         0 
+[1] "2026-12-03 09:00:02 UTC"
+     carid         model pris_dkk
+1  7061693 Tesla Model Y   239900
+3  7071136 Tesla Model Y   249900
+5  7061617 Tesla Model 3   184900
+7  7061574 Tesla Model Y   249900
+8  7070945 Tesla Model Y   269000
+9  7070942 Tesla Model Y   249900
+10 7070880 Tesla Model 3   209750
+14 7070785 Tesla Model Y   219900
+15 7070766 Tesla Model 3   299900
+17 7070724 Tesla Model Y   299500
+19 7066938 Tesla Model 3   219900
+24 7070641 Tesla Model 3   200000
+[1] 30
+  biler_i_alt ikke_solgte solgte
+1         697         692      5
+  prisobservationer
+1               881
+Afsluttet: 2026-12-03 09:08:17 UTC
