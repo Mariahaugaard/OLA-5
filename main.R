@@ -5,7 +5,14 @@ setwd("/home/ubuntu/OLA-5")
 cat("Start:", format(Sys.time()), "UTC\n")
 
 # Indsamling af data
-source("scraping.R")
+tryCatch(
+  source("scraping.R"),
+  finally = {
+    if (exists("b")) {
+      try(b$parent$close(), silent = TRUE)
+    }
+  }
+)
 
 # Lagring i MySQL
 source("database.R")

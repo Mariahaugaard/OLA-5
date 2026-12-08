@@ -1,281 +1,965 @@
-Start: 2026-11-28 14:59:53 UTC
-Side 1 - 30 biler
-Bil 1 - Motorgaarden ApS - CVR: 32446248 
-Bil 2 - Kring & Nielsen ApS - CVR: 40590692 
-Bil 3 - LW Biler - CVR: 28692706 
-Antal Teslaer: 30 
-Forhandlere fundet: 3 
-CVR-numre fundet: 3 
-    biler dubletter 
-       30         0 
-[1] "2026-11-28 14:59:53 UTC"
-    carid         model pris_dkk
-4 7058397 Tesla Model 3   199900
-[1] 30
-  biler_i_alt ikke_solgte solgte
-1         651         646      5
-  prisobservationer
-1               701
-Afsluttet: 2026-11-28 15:00:26 UTC
-Start: 2026-11-28 15:28:02 UTC
-Side 1 - 30 biler
-Bil 1 - Andersen & Martini A/S - CVR: 35037209 
-Bil 2 - Motorgaarden ApS - CVR: 32446248 
-Bil 3 - Kring & Nielsen ApS - CVR: 40590692 
-Antal Teslaer: 30 
-Forhandlere fundet: 3 
-CVR-numre fundet: 3 
-    biler dubletter 
-       30         0 
-[1] "2026-11-28 15:28:02 UTC"
-    carid         model pris_dkk
-1 7058512 Tesla Model 3   199700
-[1] 30
-  biler_i_alt ikke_solgte solgte
-1         652         647      5
-  prisobservationer
-1               731
-Afsluttet: 2026-11-28 15:28:34 UTC
-Start: 2026-11-29 09:00:01 UTC
-Side 1 - 30 biler
-Bil 1 - Borch Auto ApS - CVR: 45494330 
-Bil 2 - MP Biler ApS - CVR: 36543604 
-Bil 3 - Next Mobility Select - CVR: 40445765 
-Antal Teslaer: 30 
-Forhandlere fundet: 3 
-CVR-numre fundet: 3 
-    biler dubletter 
-       30         0 
-[1] "2026-11-29 09:00:02 UTC"
-    carid         model pris_dkk
-7 7058663 Tesla Model 3   165000
-[1] 30
-  biler_i_alt ikke_solgte solgte
-1         653         648      5
-  prisobservationer
-1               761
-Afsluttet: 2026-11-29 09:00:33 UTC
-Start: 2026-11-30 09:00:02 UTC
-Side 1 - 30 biler
-Bil 1 - PreLovedCars - CVR: 43728075 
-Bil 2 - Byskov Biler ApS - CVR: 34880697 
-Bil 3 - EV-Drive ApS - CVR: 46316592 
-Bil 4 - EV-Drive ApS - CVR: 46316592 
-Bil 5 - Ejner Hessel Slagelse - CVR: 58811211 
-Bil 6 - Byens Auto - CVR: 30151976 
-Bil 7 - Globus Biler A/S - CVR: 14214178 
-Bil 8 - AUTOONE - CVR: 34464081 
-Bil 9 - AUTOONE - CVR: 34464081 
-Bil 10 - AUTOONE - CVR: 34464081 
-Bil 11 - AUTOONE - CVR: 34464081 
-Bil 12 - Motorgaarden ApS - CVR: 32446248 
-Bil 13 - LW Biler - CVR: 28692706 
-Bil 14 - AK Biler - CVR: 39200023 
-Bil 15 - JRL Biler ApS - CVR: 43207997 
-Bil 16 - Ejner Hessel A/S, Kastrup - CVR: 58811211 
-Bil 17 - Sølyst Biler ApS - CVR: 40047190 
-Bil 18 - Boss Biler ApS - CVR: 41722819 
-Bil 19 - Bayern AutoGroup Kolding A/S - CVR: 26038561 
-Bil 20 - Autopunkt.dk A/S - CVR: 29813841 
-Bil 21 - AUTOONE ApS - CVR: 38043064 
-Bil 22 - Per Christensen Automobiler - CVR: 16957895 
-Bil 23 - Sjællands Automægler - CVR: 28894376 
-Bil 24 - Thye Biler A/S - CVR: 37982741 
-Bil 25 - Bilgården Hostrup A/S - CVR: 20975245 
-Bil 26 - Autogården - CVR: 28628544 
-Bil 27 - AUTOONE ApS - CVR: 38043064 
-Bil 28 - Car House - CVR: 36427515 
-Bil 29 - Byskov Biler ApS - CVR: 34880697 
-Bil 30 - Im Auto - Salg og Eksport ApS - CVR: 44820595 
-Antal Teslaer: 30 
-Forhandlere fundet: 30 
-CVR-numre fundet: 30 
-    biler dubletter 
-       30         0 
-[1] "2026-11-30 09:00:02 UTC"
-     carid         model pris_dkk
-2  7059944 Tesla Model Y   258995
-3  7067922 Tesla Model Y   369900
-4  7067917 Tesla Model Y   379900
-12 7059793 Tesla Model Y   269900
-16 7059691 Tesla Model 3   319900
-19 7063456 Tesla Model 3   189900
-21 7063259 Tesla Model 3   159800
-26 7059351 Tesla Model 3   129800
-27 7063126 Tesla Model 3   139800
-28 7067654 Tesla Model Y   274900
-[1] 30
-  biler_i_alt ikke_solgte solgte
-1         663         658      5
-  prisobservationer
-1               791
-Afsluttet: 2026-11-30 09:06:58 UTC
-Start: 2026-12-01 09:00:01 UTC
-Side 1 - 30 biler
-Bil 1 - C.A. Larsen Automobiler A/S Viby J - CVR: 28320566 
-Bil 2 - Carwine ApS - CVR: 42913642 
-Bil 3 - Ejner Hessel Ringkøbing - CVR: 58811211 
-Bil 4 - Top Biler ApS - CVR: 43270435 
-Bil 5 - Top Biler ApS - CVR: 43270435 
-Bil 6 - Zisko Automobiler ApS - CVR: 43471880 
-Bil 7 - LW Biler - CVR: 28692706 
-Bil 8 - LW Biler - CVR: 28692706 
-Bil 9 - 3S bilsalg ApS - CVR: 40584072 
-Bil 10 - NA - CVR: NA 
-Bil 11 - Zisko Automobiler ApS - CVR: 43471880 
-Bil 12 - NA - CVR: NA 
-Fejl ved bil 13 : Chromote: timed out waiting for response to command Runtime.evaluate 
-Fejl ved bil 14 : Chromote: timed out waiting for response to command Runtime.evaluate 
-Fejl ved bil 15 : Chromote: timed out waiting for response to command Page.navigate 
-Bil 16 - Ramsdal Biler ApS - CVR: 39683091 
-Fejl ved bil 17 : Chromote: timed out waiting for response to command Runtime.evaluate 
-Fejl ved bil 18 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 19 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 20 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 21 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 22 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 23 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 24 : Chromote: timed out waiting for response to command Page.navigate 
-Bil 25 - Andersen & Martini A/S - CVR: 35037209 
-Fejl ved bil 26 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 27 : Chromote: timed out waiting for response to command Page.navigate 
-Fejl ved bil 28 : Chromote: timed out waiting for response to command Page.navigate 
-Bil 29 - NA - CVR: NA 
-Bil 30 - Avibiler ApS - CVR: 43794655 
-Antal Teslaer: 30 
-Forhandlere fundet: 13 
-CVR-numre fundet: 13 
-    biler dubletter 
-       30         0 
-[1] "2026-12-01 09:00:02 UTC"
-     carid         model pris_dkk
-4  7061055 Tesla Model 3   144990
-5  7061052 Tesla Model 3   164990
-7  7068777 Tesla Model Y   229900
-8  7068776 Tesla Model Y   224900
-9  7061025 Tesla Model Y   289900
-10 7061021 Tesla Model Y   392900
-12 7060857 Tesla Model Y   289995
-13 7060847 Tesla Model Y   249900
-14 7068646 Tesla Model 3   294900
-16 7068618 Tesla Model 3   244995
-19 7068586 Tesla Model 3   315000
-28 7068339 Tesla Model 3   369990
-[1] 30
-  biler_i_alt ikke_solgte solgte
-1         675         670      5
-  prisobservationer
-1               821
-Afsluttet: 2026-12-01 09:08:35 UTC
-Start: 2026-12-02 09:00:01 UTC
-Side 1 - 30 biler
-Bil 1 - P. Christensen - CVR: 80493215 
+Start: 2026-12-08 13:15:11 UTC
+Side 1 - 30 nye biler
+Side 2 - 30 nye biler
+Side 3 - 30 nye biler
+Side 4 - 30 nye biler
+Side 5 - 30 nye biler
+Side 6 - 30 nye biler
+Side 7 - 30 nye biler
+Side 8 - 30 nye biler
+Side 9 - 30 nye biler
+Alle søgeresultatsider gennemgået
+Bil 1 - Auto World - CVR: 39240157 
 Bil 2 - Kraft Biler A/S - CVR: 28859309 
-Bil 3 - Ejner Hessel Roskilde - CVR: 58811211 
-Bil 4 - Bilhuset Elmer A/S - CVR: 18454033 
-Bil 5 - LW Biler - CVR: 28692706 
-Bil 6 - Novicar ApS - CVR: 46766504 
-Bil 7 - LW Biler - CVR: 28692706 
-Bil 8 - Zisko Automobiler ApS - CVR: 43471880 
-Fejl ved bil 9 : Chromote: timed out waiting for response to command Runtime.evaluate 
-Bil 10 - Aunsbjerg Odense A/S - CVR: 18628139 
-Bil 11 - KP Nissen & Søn Aarøsund A/S - CVR: 16206504 
-Bil 12 - AUTOONE ApS - CVR: 38043064 
-Bil 13 - Zisko Automobiler ApS - CVR: 43471880 
-Bil 14 - Kloster Biler ApS - CVR: 40777822 
-Bil 15 - MH Automobiler ApS - CVR: 37505757 
-Bil 16 - Car2U Aps - CVR: 39333740 
-Bil 17 - Autohuset Vestergaard A/S Personvogne - CVR: 18930579 
-Bil 18 - Per Christensen Automobiler - CVR: 16957895 
-Bil 19 - Im Auto - Salg og Eksport ApS - CVR: 44820595 
-Bil 20 - Kraft Biler A/S - CVR: 28859309 
-Bil 21 - Thye Biler A/S - CVR: 37982741 
-Bil 22 - IM Biler - CVR: 39588781 
-Bil 23 - Børge Hansen Automobiler A/S - CVR: 20137282 
-Bil 24 - S.E.J. Biler ApS - CVR: 34605513 
+Bil 3 - JNR BILER - CVR: 35427899 
+Bil 4 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 5 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 6 - AUTOONE ApS - CVR: 38043064 
+Bil 7 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 8 - Smart Autohus ApS - CVR: 44762315 
+Bil 9 - MP Biler ApS - CVR: 36543604 
+Bil 10 - Top Biler ApS - CVR: 43270435 
+Bil 11 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 12 - Tumlinghøj Auto - CVR: 35388850 
+Bil 13 - Andersen Biler A/S - Herlev - CVR: 17694707 
+Bil 14 - Auto 85 - CVR: 14851739 
+Bil 15 - Byens Auto - CVR: 30151976 
+Bil 16 - Ring Biler ApS - CVR: 18673339 
+Bil 17 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 18 - Carplace A/S - CVR: 38320386 
+Fejl ved bil 19 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Bil 20 - NA - CVR: NA 
+Bil 21 - JRL Biler ApS - CVR: 43207997 
+Bil 22 - JNR BILER - CVR: 35427899 
+Bil 23 - Vestergaard Biler ApS - CVR: 45379442 
+Bil 24 - Lønquist Auto Aps - CVR: 38184393 
+Bil 25 - Jens Fisker Automobiler A/S - CVR: 30546849 
+Bil 26 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 27 - LILLEBÆLT AUTO - CVR: 21994154 
+Bil 28 - Landsbyens Auto - CVR: 29104883 
+Fejl ved bil 29 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Fejl ved bil 30 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 31 : Chromote: timed out waiting for response to command Page.navigate 
+Fejl ved bil 32 : Chromote: timed out waiting for response to command Page.navigate 
+Bil 33 - HC Auto A/S - CVR: 29620989 
+Fejl ved bil 34 : Chromote: timed out waiting for response to command Page.navigate 
+Bil 35 - Erik Maibom A/S - CVR: 27211615 
+Bil 36 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 37 - Mr. Cars ApS - CVR: 44848481 
+Bil 38 - Henrik Wessel A/S, Kgs. Lyngby - CVR: 33386222 
+Bil 39 - Sjællands Automægler - CVR: 28894376 
+Bil 40 - Molges Biler - CVR: 46589289 
+Bil 41 - BM Biler - CVR: 39255952 
+Start: 2026-12-08 13:33:06 UTC
+Side 1 - 30 nye biler
+Side 2 - 30 nye biler
+Side 3 - 30 nye biler
+Side 4 - 30 nye biler
+Side 5 - 30 nye biler
+Side 6 - 30 nye biler
+Side 7 - 30 nye biler
+Side 8 - 30 nye biler
+Side 9 - 30 nye biler
+Alle søgeresultatsider gennemgået
+Bil 1 - Erik Maibom A/S - CVR: 27211615 
+Bil 2 - Auto World - CVR: 39240157 
+Bil 3 - Kraft Biler A/S - CVR: 28859309 
+Bil 4 - JNR BILER - CVR: 35427899 
+Bil 5 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 6 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 7 - AUTOONE ApS - CVR: 38043064 
+Bil 8 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 9 - Smart Autohus ApS - CVR: 44762315 
+Bil 10 - MP Biler ApS - CVR: 36543604 
+Bil 11 - Top Biler ApS - CVR: 43270435 
+Bil 12 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 13 - Tumlinghøj Auto - CVR: 35388850 
+Bil 14 - Andersen Biler A/S - Herlev - CVR: 17694707 
+Bil 15 - Auto 85 - CVR: 14851739 
+Bil 16 - Byens Auto - CVR: 30151976 
+Bil 17 - Ring Biler ApS - CVR: 18673339 
+Bil 18 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 19 - Carplace A/S - CVR: 38320386 
+Bil 20 - Frimann Hansen Automobiler – Slagelse - CVR: 21239240 
+Bil 21 - Frimann Hansen Automobiler – Slagelse - CVR: 21239240 
+Bil 22 - JRL Biler ApS - CVR: 43207997 
+Bil 23 - JNR BILER - CVR: 35427899 
+Bil 24 - Vestergaard Biler ApS - CVR: 45379442 
 Bil 25 - Lønquist Auto Aps - CVR: 38184393 
-Bil 26 - Komfort Biler A/S - CVR: 35469044 
-Bil 27 - Dragsholm Bilsalg - CVR: 25545001 
-Bil 28 - Ejner Hessel A/S - CVR: 58811211 
-Bil 29 - Karvil Biler A/S - CVR: 26172403 
-Bil 30 - Autoleth A/S - CVR: 15884045 
-Antal Teslaer: 30 
-Forhandlere fundet: 29 
-CVR-numre fundet: 29 
+Bil 26 - Jens Fisker Automobiler A/S - CVR: 30546849 
+Bil 27 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 28 - LILLEBÆLT AUTO - CVR: 21994154 
+Bil 29 - Landsbyens Auto - CVR: 29104883 
+Bil 30 - Linderoth A/S - CVR: 27343198 
+Bil 31 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 32 - MDcars ApS - CVR: 40379991 
+Bil 33 - Langsø Biler Silkeborg Aps - CVR: 42113883 
+Bil 34 - HC Auto A/S - CVR: 29620989 
+Bil 35 - NA - CVR: NA 
+Bil 36 - Erik Maibom A/S - CVR: 27211615 
+Bil 37 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 38 - Mr. Cars ApS - CVR: 44848481 
+Bil 39 - Henrik Wessel A/S, Kgs. Lyngby - CVR: 33386222 
+Bil 40 - Sjællands Automægler - CVR: 28894376 
+Bil 41 - Molges Biler - CVR: 46589289 
+Bil 42 - BM Biler - CVR: 39255952 
+Bil 43 - BM Biler - CVR: 39255952 
+Bil 44 - BM Biler - CVR: 39255952 
+Bil 45 - AU2 CPH ApS - CVR: 38758667 
+Bil 46 - Jens Fisker Automobiler A/S - CVR: 30546849 
+Bil 47 - Autoforumaabenraa A/S - CVR: 41805250 
+Bil 48 - HC Auto A/S - CVR: 29620989 
+Bil 49 - NA - CVR: NA 
+Bil 50 - Allans Automobiler ApS - CVR: 45347257 
+Bil 51 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 52 - Børge Hansen Automobiler A/S - CVR: 20137282 
+Bil 53 - Top Biler ApS - CVR: 43270435 
+Bil 54 - HAY Biler ApS - CVR: 45418812 
+Bil 55 - Østergaard Automobiler ApS - CVR: 10130115 
+Bil 56 - Frimann Hansen Automobiler – Slagelse - CVR: 21239240 
+Bil 57 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 58 - Bilhuset Hvidovre - CVR: 46618149 
+Bil 59 - Lyngerup Biler - CVR: 13413932 
+Bil 60 - City Car Group Aps. - CVR: 40711864 
+Bil 61 - Erik Maibom A/S - CVR: 27211615 
+Bil 62 - MP Biler ApS - CVR: 36543604 
+Bil 63 - MP Biler ApS - CVR: 36543604 
+Bil 64 - Nordic Bilcenter ApS - CVR: 44645882 
+Bil 65 - Rørbæk Biler A/S, Frederikshavn - CVR: 28324537 
+Bil 66 - Andersen & Martini A/S - Tåstrup - CVR: 35037209 
+Bil 67 - NA - CVR: NA 
+Bil 68 - Bilhuset Køge A/S - CVR: 31857309 
+Bil 69 - JNR BILER - CVR: 35427899 
+Bil 70 - Bischoff Biler - CVR: 40411054 
+Bil 71 - AUTOLANDET - CVR: 33770529 
+Bil 72 - Lønquist Auto Aps - CVR: 38184393 
+Bil 73 - Ring Biler ApS - CVR: 18673339 
+Bil 74 - Færges Autohandel - CVR: 17328190 
+Bil 75 - MP Biler ApS - CVR: 36543604 
+Bil 76 - Frimann Hansen Automobiler A/S - CVR: 21239240 
+Bil 77 - NA - CVR: NA 
+Bil 78 - P. Christensen A/S, Stellantis Kolding - CVR: 80493215 
+Bil 79 - NA - CVR: NA 
+Bil 80 - KeyCars I/S - CVR: 45446514 
+Bil 81 - Molges Biler - CVR: 46589289 
+Bil 82 - Færges Autohandel - CVR: 17328190 
+Bil 83 - Kofoed & Thomsen A/S - CVR: 33975112 
+Bil 84 - JRL Biler ApS - CVR: 43207997 
+Bil 85 - City Car Group Aps. - CVR: 40711864 
+Bil 86 - Poul Munk A/S - CVR: 13118205 
+Bil 87 - Poul Munk A/S - CVR: 13118205 
+Bil 88 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 89 - BILBOEL A/S - CVR: 42534188 
+Bil 90 - NA - CVR: NA 
+Bil 91 - Henrik Wessel A/S, Amager - CVR: 81727511 
+Bil 92 - NA - CVR: NA 
+Bil 93 - C.A. Larsen Automobiler A/S Viby J - CVR: 28320566 
+Bil 94 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 95 - JNR BILER - CVR: 35427899 
+Bil 96 - KeyCars I/S - CVR: 45446514 
+Bil 97 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 98 - JNR BILER - CVR: 35427899 
+Bil 99 - K2 Biler ApS. - CVR: 41457635 
+Bil 100 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 101 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 102 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 103 - Jørs Biler, Næstved - CVR: 10044758 
+Bil 104 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 105 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 106 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 107 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 108 - Sørby Autocenter ApS - CVR: 44924498 
+Bil 109 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 110 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 111 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 112 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 113 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 114 - J.O. AUTO ApS - CVR: 31776929 
+Bil 115 - Bilhuset Hvidovre - CVR: 46618149 
+Bil 116 - O&M Bilsalg ApS - CVR: 45688593 
+Bil 117 - Rørbæk Biler A/S, Frederikshavn - CVR: 28324537 
+Bil 118 - NELTOFT GRUPPEN.DK - CVR: 17158643 
+Bil 119 - NA - CVR: NA 
+Bil 120 - Henrik Wessel A/S, Kgs. Lyngby - CVR: 33386222 
+Bil 121 - BILBOEL A/S - CVR: 42534188 
+Bil 122 - NA - CVR: NA 
+Bil 123 - MAX DUE A/S - Slagelse - CVR: 81813418 
+Bil 124 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 125 - Lyngerup Biler - CVR: 13413932 
+Bil 126 - Deigaard Automobiler - CVR: 31964393 
+Bil 127 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 128 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 129 - Au2vest Bilsalg - CVR: 37874299 
+Bil 130 - NA - CVR: NA 
+Bil 131 - LW Biler - CVR: 28692706 
+Bil 132 - Niels Johannesen Automobiler - CVR: 33067607 
+Bil 133 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 134 - NELTOFT GRUPPEN.DK - CVR: 17158643 
+Bil 135 - NA - CVR: NA 
+Bil 136 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 137 - NA - CVR: NA 
+Bil 138 - KvaliBiler ApS - CVR: 44831945 
+Bil 139 - NA - CVR: NA 
+Bil 140 - NA - CVR: NA 
+Bil 141 - Taastrup Bilsalg ApS - CVR: 41420472 
+Bil 142 - Jørs Biler, Næstved - CVR: 10044758 
+Bil 143 - Ring Biler ApS - CVR: 18673339 
+Bil 144 - Skibby Automester - CVR: 18501384 
+Bil 145 - NA - CVR: NA 
+Bil 146 - JH BILER APS - CVR: 42255920 
+Bil 147 - Holmens Automobiler - CVR: 41065370 
+Fejl ved bil 148 : Chromote: timed out waiting for response to command Runtime.evaluate 
+Fejl ved bil 149 : Session and underlying target have been closed. 
+Fejl ved bil 150 : Session and underlying target have been closed. 
+Fejl ved bil 151 : Session and underlying target have been closed. 
+Fejl ved bil 152 : Session and underlying target have been closed. 
+Fejl ved bil 153 : Session and underlying target have been closed. 
+Fejl ved bil 154 : Session and underlying target have been closed. 
+Fejl ved bil 155 : Session and underlying target have been closed. 
+Fejl ved bil 156 : Session and underlying target have been closed. 
+Fejl ved bil 157 : Session and underlying target have been closed. 
+Fejl ved bil 158 : Session and underlying target have been closed. 
+Fejl ved bil 159 : Session and underlying target have been closed. 
+Fejl ved bil 160 : Session and underlying target have been closed. 
+Fejl ved bil 161 : Session and underlying target have been closed. 
+Fejl ved bil 162 : Session and underlying target have been closed. 
+Fejl ved bil 163 : Session and underlying target have been closed. 
+Fejl ved bil 164 : Session and underlying target have been closed. 
+Fejl ved bil 165 : Session and underlying target have been closed. 
+Fejl ved bil 166 : Session and underlying target have been closed. 
+Fejl ved bil 167 : Session and underlying target have been closed. 
+Fejl ved bil 168 : Session and underlying target have been closed. 
+Fejl ved bil 169 : Session and underlying target have been closed. 
+Fejl ved bil 170 : Session and underlying target have been closed. 
+Fejl ved bil 171 : Session and underlying target have been closed. 
+Fejl ved bil 172 : Session and underlying target have been closed. 
+Fejl ved bil 173 : Session and underlying target have been closed. 
+Fejl ved bil 174 : Session and underlying target have been closed. 
+Fejl ved bil 175 : Session and underlying target have been closed. 
+Fejl ved bil 176 : Session and underlying target have been closed. 
+Fejl ved bil 177 : Session and underlying target have been closed. 
+Fejl ved bil 178 : Session and underlying target have been closed. 
+Fejl ved bil 179 : Session and underlying target have been closed. 
+Fejl ved bil 180 : Session and underlying target have been closed. 
+Fejl ved bil 181 : Session and underlying target have been closed. 
+Fejl ved bil 182 : Session and underlying target have been closed. 
+Fejl ved bil 183 : Session and underlying target have been closed. 
+Fejl ved bil 184 : Session and underlying target have been closed. 
+Fejl ved bil 185 : Session and underlying target have been closed. 
+Fejl ved bil 186 : Session and underlying target have been closed. 
+Fejl ved bil 187 : Session and underlying target have been closed. 
+Fejl ved bil 188 : Session and underlying target have been closed. 
+Fejl ved bil 189 : Session and underlying target have been closed. 
+Fejl ved bil 190 : Session and underlying target have been closed. 
+Fejl ved bil 191 : Session and underlying target have been closed. 
+Fejl ved bil 192 : Session and underlying target have been closed. 
+Fejl ved bil 193 : Session and underlying target have been closed. 
+Fejl ved bil 194 : Session and underlying target have been closed. 
+Fejl ved bil 195 : Session and underlying target have been closed. 
+Fejl ved bil 196 : Session and underlying target have been closed. 
+Fejl ved bil 197 : Session and underlying target have been closed. 
+Fejl ved bil 198 : Session and underlying target have been closed. 
+Fejl ved bil 199 : Session and underlying target have been closed. 
+Fejl ved bil 200 : Session and underlying target have been closed. 
+Fejl ved bil 201 : Session and underlying target have been closed. 
+Fejl ved bil 202 : Session and underlying target have been closed. 
+Fejl ved bil 203 : Session and underlying target have been closed. 
+Fejl ved bil 204 : Session and underlying target have been closed. 
+Fejl ved bil 205 : Session and underlying target have been closed. 
+Fejl ved bil 206 : Session and underlying target have been closed. 
+Fejl ved bil 207 : Session and underlying target have been closed. 
+Fejl ved bil 208 : Session and underlying target have been closed. 
+Fejl ved bil 209 : Session and underlying target have been closed. 
+Fejl ved bil 210 : Session and underlying target have been closed. 
+Fejl ved bil 211 : Session and underlying target have been closed. 
+Fejl ved bil 212 : Session and underlying target have been closed. 
+Fejl ved bil 213 : Session and underlying target have been closed. 
+Fejl ved bil 214 : Session and underlying target have been closed. 
+Fejl ved bil 215 : Session and underlying target have been closed. 
+Fejl ved bil 216 : Session and underlying target have been closed. 
+Fejl ved bil 217 : Session and underlying target have been closed. 
+Fejl ved bil 218 : Session and underlying target have been closed. 
+Fejl ved bil 219 : Session and underlying target have been closed. 
+Fejl ved bil 220 : Session and underlying target have been closed. 
+Fejl ved bil 221 : Session and underlying target have been closed. 
+Fejl ved bil 222 : Session and underlying target have been closed. 
+Fejl ved bil 223 : Session and underlying target have been closed. 
+Fejl ved bil 224 : Session and underlying target have been closed. 
+Fejl ved bil 225 : Session and underlying target have been closed. 
+Fejl ved bil 226 : Session and underlying target have been closed. 
+Fejl ved bil 227 : Session and underlying target have been closed. 
+Fejl ved bil 228 : Session and underlying target have been closed. 
+Fejl ved bil 229 : Session and underlying target have been closed. 
+Fejl ved bil 230 : Session and underlying target have been closed. 
+Fejl ved bil 231 : Session and underlying target have been closed. 
+Fejl ved bil 232 : Session and underlying target have been closed. 
+Fejl ved bil 233 : Session and underlying target have been closed. 
+Fejl ved bil 234 : Session and underlying target have been closed. 
+Fejl ved bil 235 : Session and underlying target have been closed. 
+Fejl ved bil 236 : Session and underlying target have been closed. 
+Fejl ved bil 237 : Session and underlying target have been closed. 
+Fejl ved bil 238 : Session and underlying target have been closed. 
+Fejl ved bil 239 : Session and underlying target have been closed. 
+Fejl ved bil 240 : Session and underlying target have been closed. 
+Fejl ved bil 241 : Session and underlying target have been closed. 
+Fejl ved bil 242 : Session and underlying target have been closed. 
+Fejl ved bil 243 : Session and underlying target have been closed. 
+Fejl ved bil 244 : Session and underlying target have been closed. 
+Fejl ved bil 245 : Session and underlying target have been closed. 
+Fejl ved bil 246 : Session and underlying target have been closed. 
+Fejl ved bil 247 : Session and underlying target have been closed. 
+Fejl ved bil 248 : Session and underlying target have been closed. 
+Fejl ved bil 249 : Session and underlying target have been closed. 
+Fejl ved bil 250 : Session and underlying target have been closed. 
+Fejl ved bil 251 : Session and underlying target have been closed. 
+Fejl ved bil 252 : Session and underlying target have been closed. 
+Fejl ved bil 253 : Session and underlying target have been closed. 
+Fejl ved bil 254 : Session and underlying target have been closed. 
+Fejl ved bil 255 : Session and underlying target have been closed. 
+Fejl ved bil 256 : Session and underlying target have been closed. 
+Fejl ved bil 257 : Session and underlying target have been closed. 
+Fejl ved bil 258 : Session and underlying target have been closed. 
+Fejl ved bil 259 : Session and underlying target have been closed. 
+Fejl ved bil 260 : Session and underlying target have been closed. 
+Fejl ved bil 261 : Session and underlying target have been closed. 
+Fejl ved bil 262 : Session and underlying target have been closed. 
+Fejl ved bil 263 : Session and underlying target have been closed. 
+Fejl ved bil 264 : Session and underlying target have been closed. 
+Fejl ved bil 265 : Session and underlying target have been closed. 
+Fejl ved bil 266 : Session and underlying target have been closed. 
+Fejl ved bil 267 : Session and underlying target have been closed. 
+Fejl ved bil 268 : Session and underlying target have been closed. 
+Fejl ved bil 269 : Session and underlying target have been closed. 
+Fejl ved bil 270 : Session and underlying target have been closed. 
+Antal Peugeot 208: 270 
+Forhandlere fundet: 132 
+CVR-numre fundet: 132 
+[2026-12-08 14:25:44] [warning] got non-close frame while closing
+Warning message:
+In callback(...) :
+  Chromote has received a Inspector.targetCrashed event. This means that the ChromoteSession has probably crashed.
     biler dubletter 
-       30         0 
-[1] "2026-12-02 09:00:02 UTC"
-     carid         model pris_dkk
-3  7069933 Tesla Model 3   334900
-6  7069859 Tesla Model Y   279900
-8  7066057 Tesla Model 3   144900
-9  7069763 Tesla Model Y   219700
-10 7069698 Tesla Model 3   279500
-11 7069687 Tesla Model 3   164900
-13 7069661 Tesla Model 3   184900
-24 7069299 Tesla Model 3   184900
-27 7069257 Tesla Model Y   284000
-30 7069193 Tesla Model 3   239900
-[1] 30
+      270         0 
+[1] "2026-12-08 13:33:07 UTC"
+      carid       model pris_dkk
+1   6912793 Peugeot 208   144900
+2   7048526 Peugeot 208    49900
+3   7007451 Peugeot 208   129999
+4   6555837 Peugeot 208    44900
+5   6919171 Peugeot 208    24900
+6   7021391 Peugeot 208    24900
+7   7039430 Peugeot 208   104800
+8   6963535 Peugeot 208    89700
+9   7057786 Peugeot 208    69900
+10  6811967 Peugeot 208   143900
+11  7057680 Peugeot 208    72990
+12  7067136 Peugeot 208   149900
+13  6826130 Peugeot 208    85000
+14  7052725 Peugeot 208   139900
+15  7010272 Peugeot 208   159800
+16  6859055 Peugeot 208    24900
+17  6864888 Peugeot 208   124800
+18  7038202 Peugeot 208   134700
+19  7001464 Peugeot 208   109900
+20  7017130 Peugeot 208   109900
+21  6994146 Peugeot 208   104990
+22  6921377 Peugeot 208   119800
+23  6893407 Peugeot 208    59900
+24  7065533 Peugeot 208    67400
+25  6939269 Peugeot 208    69900
+26  7037593 Peugeot 208   106900
+27  6858485 Peugeot 208   114700
+28  7037574 Peugeot 208    99900
+29  6921111 Peugeot 208   145000
+30  6939214 Peugeot 208   110000
+31  6954142 Peugeot 208   124900
+32  7047093 Peugeot 208    54900
+33  7005941 Peugeot 208   104900
+34  7047033 Peugeot 208    89800
+35  7028536 Peugeot 208    39990
+36  7036920 Peugeot 208    99900
+37  7028113 Peugeot 208    24900
+38  6976658 Peugeot 208    89900
+39  7064141 Peugeot 208   114900
+40  7045801 Peugeot 208    89000
+41  6916766 Peugeot 208    89900
+42  7073462 Peugeot 208    55000
+43  7073460 Peugeot 208    35000
+44  7073459 Peugeot 208    59800
+45  7073436 Peugeot 208    69900
+46  7017520 Peugeot 208   106900
+47  7072923 Peugeot 208    69900
+48  7072917 Peugeot 208    89900
+49  7045135 Peugeot 208    99900
+50  7026933 Peugeot 208    24999
+51  6979577 Peugeot 208   149900
+52  6917591 Peugeot 208    95900
+53  6969562 Peugeot 208    64990
+54  7062976 Peugeot 208    84900
+55  7072510 Peugeot 208    97700
+56  6982856 Peugeot 208   104990
+57  7008023 Peugeot 208    29900
+58  7062599 Peugeot 208    58600
+59  7072241 Peugeot 208    84500
+60  7062531 Peugeot 208    49900
+61  7062351 Peugeot 208   144900
+62  6944829 Peugeot 208   109700
+63  6744115 Peugeot 208   109700
+64  7067477 Peugeot 208    64900
+65  7054317 Peugeot 208   104800
+66  7062217 Peugeot 208   114400
+67  7007621 Peugeot 208   109900
+68  7054144 Peugeot 208    99777
+69  6855286 Peugeot 208    59900
+70  7071472 Peugeot 208    99800
+71  6707356 Peugeot 208    89800
+72  7007016 Peugeot 208    89900
+73  6828079 Peugeot 208   129999
+74  7035307 Peugeot 208    74800
+75  6969048 Peugeot 208    79900
+76  7070754 Peugeot 208    99900
+77  7034657 Peugeot 208    99700
+78  6943644 Peugeot 208   149600
+79  7042586 Peugeot 208    99900
+80  6981910 Peugeot 208    39900
+81  6947109 Peugeot 208    84900
+82  7023972 Peugeot 208    49900
+83  6958146 Peugeot 208   129900
+84  6967706 Peugeot 208   129800
+85  7033645 Peugeot 208    19999
+86  7015506 Peugeot 208   166990
+87  6839123 Peugeot 208   129990
+88  7069369 Peugeot 208    94900
+89  7005135 Peugeot 208    79800
+90  7069072 Peugeot 208   109900
+91  6996128 Peugeot 208   159900
+92  6995991 Peugeot 208    34990
+93  7060817 Peugeot 208   129900
+94  6740950 Peugeot 208   148900
+95  6710456 Peugeot 208    64900
+96  7060709 Peugeot 208    34900
+97  7014405 Peugeot 208   154900
+98  6456969 Peugeot 208    49900
+99  6984988 Peugeot 208   139800
+100 6870977 Peugeot 208   129900
+101 6870917 Peugeot 208   149900
+102 6941880 Peugeot 208   129900
+103 6995582 Peugeot 208   119800
+104 6930470 Peugeot 208   114900
+105 6941672 Peugeot 208   109900
+106 6950823 Peugeot 208   149900
+107 6984739 Peugeot 208   119800
+108 7060239 Peugeot 208    79900
+109 6938507 Peugeot 208    34900
+110 6948391 Peugeot 208    29900
+111 6777467 Peugeot 208    94900
+112 6888576 Peugeot 208    59800
+113 7013492 Peugeot 208    24900
+114 7059870 Peugeot 208   112990
+115 7049865 Peugeot 208    45000
+116 7022694 Peugeot 208    33500
+117 7041555 Peugeot 208    89400
+118 7031160 Peugeot 208    44900
+119 6994338 Peugeot 208    89999
+120 7031065 Peugeot 208   164900
+121 7049203 Peugeot 208   129800
+122 7012487 Peugeot 208    34900
+123 7058991 Peugeot 208   159900
+124 6993897 Peugeot 208    34900
+125 6896091 Peugeot 208    69500
+126 6982787 Peugeot 208    55000
+127 7012397 Peugeot 208    99800
+128 6993639 Peugeot 208    29900
+129 6956422 Peugeot 208    19499
+130 6994032 Peugeot 208   139900
+131 7008959 Peugeot 208   113900
+132 6972983 Peugeot 208   116900
+133 7058390 Peugeot 208   109800
+134 7029981 Peugeot 208    44900
+135 7074184 Peugeot 208    34999
+136 6767188 Peugeot 208    99700
+137 6902249 Peugeot 208    59990
+138 7073951 Peugeot 208    38900
+139 7067679 Peugeot 208    34900
+140 7042246 Peugeot 208   125000
+141 7073548 Peugeot 208    74700
+142 6764277 Peugeot 208   124800
+143 6763765 Peugeot 208    89800
+144 7072850 Peugeot 208    50800
+145 7072572 Peugeot 208    37500
+146 6985304 Peugeot 208    52500
+147 6979030 Peugeot 208    24900
+148 6639449 Peugeot 208   159900
+149 6557479 Peugeot 208   119900
+150 7072166 Peugeot 208    99900
+151 7072012 Peugeot 208   119800
+152 7071599 Peugeot 208    34700
+153 7071318 Peugeot 208    24900
+154 7045608 Peugeot 208    52000
+155 7070345 Peugeot 208    36900
+156 7070317 Peugeot 208    37999
+157 7069867 Peugeot 208    87700
+158 7069587 Peugeot 208   109900
+159 7017793 Peugeot 208    85000
+160 7068739 Peugeot 208    72000
+161 7068700 Peugeot 208    99900
+162 7016488 Peugeot 208   139900
+163 6983921 Peugeot 208   119900
+164 7067781 Peugeot 208    69900
+165 6915423 Peugeot 208    79900
+166 7067619 Peugeot 208    29900
+167 7067468 Peugeot 208   139820
+168 7067332 Peugeot 208    58000
+169 7066472 Peugeot 208    79900
+170 7066299 Peugeot 208    59900
+171 7066078 Peugeot 208    24900
+172 7065895 Peugeot 208    54900
+173 7065308 Peugeot 208   125000
+174 7039282 Peugeot 208    95000
+175 6879726 Peugeot 208    69900
+176 7064564 Peugeot 208   109000
+177 7064351 Peugeot 208    74800
+178 7063818 Peugeot 208    58000
+179 6978646 Peugeot 208    66900
+180 7037760 Peugeot 208   160000
+181 7062552 Peugeot 208    44500
+182 7062347 Peugeot 208    64900
+183 6978266 Peugeot 208   164900
+184 7061591 Peugeot 208    50000
+185 7061292 Peugeot 208    54995
+186 7035439 Peugeot 208    24950
+187 7060430 Peugeot 208    58000
+188 6975068 Peugeot 208   109900
+189 6894303 Peugeot 208   129900
+190 7058909 Peugeot 208    39000
+191 7058589 Peugeot 208   124900
+192 6815503 Peugeot 208    79700
+193 7055866 Peugeot 208   112820
+194 7055728 Peugeot 208    45000
+195 7055651 Peugeot 208   109900
+196 6803410 Peugeot 208    54900
+197 7055061 Peugeot 208    34900
+198 7053922 Peugeot 208   129900
+199 7052890 Peugeot 208    84900
+200 7052887 Peugeot 208    24000
+201 7051513 Peugeot 208    29900
+202 7051330 Peugeot 208    85000
+203 7050346 Peugeot 208    99900
+204 6965409 Peugeot 208    99900
+205 7049351 Peugeot 208    79900
+206 7049181 Peugeot 208    31900
+207 7049180 Peugeot 208    74900
+208 7049167 Peugeot 208   117900
+209 7049126 Peugeot 208    74900
+210 6962403 Peugeot 208    39900
+211 6885212 Peugeot 208   114900
+212 6955880 Peugeot 208    29900
+213 6884617 Peugeot 208    79500
+214 6955613 Peugeot 208    34999
+215 6954939 Peugeot 208    29999
+216 6870543 Peugeot 208    69900
+217 7043935 Peugeot 208   144900
+218 7043202 Peugeot 208    69800
+219 6881756 Peugeot 208   109900
+220 6958980 Peugeot 208   169900
+221 7039679 Peugeot 208    49800
+222 6874215 Peugeot 208   149900
+223 7038775 Peugeot 208   144900
+224 6953498 Peugeot 208   109900
+225 7036548 Peugeot 208    13000
+226 7035812 Peugeot 208    37900
+227 6872227 Peugeot 208   114900
+228 7034750 Peugeot 208    73900
+229 7034506 Peugeot 208    58900
+230 7033733 Peugeot 208   149900
+231 6857012 Peugeot 208   129900
+232 7029634 Peugeot 208    25000
+233 6946928 Peugeot 208    89800
+234 6866299 Peugeot 208    49900
+235 7028282 Peugeot 208    52900
+236 7027861 Peugeot 208    99700
+237 6864566 Peugeot 208    49900
+238 6943532 Peugeot 208   104900
+239 7023747 Peugeot 208    42900
+240 6921294 Peugeot 208    29900
+241 7020910 Peugeot 208    57900
+242 6939396 Peugeot 208    29900
+243 6937620 Peugeot 208   129900
+244 7012567 Peugeot 208    54800
+245 6930822 Peugeot 208   138900
+246 7010308 Peugeot 208    34900
+247 6930092 Peugeot 208   169900
+248 7009885 Peugeot 208    39900
+249 7009669 Peugeot 208   104999
+250 7006781 Peugeot 208    94900
+251 6847660 Peugeot 208    69800
+252 7005044 Peugeot 208    69900
+253 7004125 Peugeot 208    59900
+254 6842475 Peugeot 208    99900
+255 6998432 Peugeot 208    79900
+256 6997575 Peugeot 208    23000
+257 6997566 Peugeot 208    39800
+258 6995916 Peugeot 208    44900
+259 6995161 Peugeot 208    51900
+260 6994589 Peugeot 208   117900
+261 6993695 Peugeot 208    64900
+262 6757904 Peugeot 208    93900
+263 6753645 Peugeot 208   109900
+264 6701025 Peugeot 208    99900
+265 6689352 Peugeot 208    44900
+266 6671460 Peugeot 208   119900
+267 6182029 Peugeot 208    49900
+268 6119190 Peugeot 208    64700
+269 5995022 Peugeot 208   149990
+270 5488793 Peugeot 208    39800
+Nye prisobservationer: 270 
+Biler markeret som solgt: 0 
   biler_i_alt ikke_solgte solgte
-1         685         680      5
+1         270         270      0
   prisobservationer
-1               851
-Afsluttet: 2026-12-02 09:07:12 UTC
-Start: 2026-12-03 09:00:01 UTC
-Side 1 - 30 biler
-Bil 1 - Au2cars Service ApS - CVR: 42434337 
-Bil 2 - Silkeborg Motor Co. ApS - CVR: 29399190 
-Bil 3 - Autocentralen Vejle A/S - CVR: 77552812 
-Bil 4 - Vestjysk Bilhus A/S - CVR: 29843864 
-Bil 5 - Sølyst Biler ApS - CVR: 40047190 
-Bil 6 - Ejner Hessel Slagelse - CVR: 58811211 
-Bil 7 - Kærby biler ApS - CVR: 38306073 
-Bil 8 - Kiel Automobiler ApS - CVR: 37070459 
-Bil 9 - Pedersen & Nielsen A/S Hjørring - CVR: 14854738 
-Bil 10 - Frederik Hansen Automobiler ApS - CVR: 46165616 
-Bil 11 - Andersen & Martini A/S - CVR: 35037209 
-Bil 12 - Andersen & Martini A/S - CVR: 35037209 
-Bil 13 - Flexlease.nu Odense A/S - CVR: 37777501 
-Bil 14 - AA Bilcenter ApS - CVR: 41373334 
-Fejl ved bil 15 : Chromote: timed out waiting for response to command Runtime.evaluate 
-Fejl ved bil 16 : Chromote: timed out waiting for response to command Runtime.evaluate 
-Bil 17 - Dragsholm Bilsalg - CVR: 25545001 
-Bil 18 - Uggerhøj Brønderslev A/S - CVR: 60227519 
-Bil 19 - PreLovedCars - CVR: 43728075 
-Bil 20 - Andersen Biler A/S - Herlev - CVR: 17694707 
-Bil 21 - Jens Fisker Automobiler A/S - CVR: 30546849 
-Bil 22 - Andersen Biler A/S - Roskilde - CVR: 17694707 
-Bil 23 - LJ Biler A/S - CVR: 30721853 
-Bil 24 - CARCLUB A/S - Kolding - CVR: 32358942 
-Bil 25 - Holmebiler - CVR: 32299733 
-Bil 26 - Green Garage - CVR: 42504505 
-Bil 27 - Dragsholm Bilsalg - CVR: 25545001 
-Bil 28 - Donica Biler ApS - CVR: 41841591 
-Bil 29 - Donica Biler ApS - CVR: 41841591 
-Bil 30 - Ring Biler ApS - CVR: 18673339 
-Antal Teslaer: 30 
-Forhandlere fundet: 28 
-CVR-numre fundet: 28 
+1               270
+Afsluttet: 2026-12-08 14:25:45 UTC
+Start: 2026-12-08 14:45:45 UTC
+Side 1 - 30 nye biler
+Chrome genstartet
+Side 2 - 30 nye biler
+Chrome genstartet
+Side 3 - 30 nye biler
+Chrome genstartet
+Side 4 - 30 nye biler
+[2026-12-08 14:46:41] [warning] got non-close frame while closing
+Chrome genstartet
+Side 5 - 30 nye biler
+Chrome genstartet
+Side 6 - 30 nye biler
+Chrome genstartet
+Side 7 - 30 nye biler
+Chrome genstartet
+Side 8 - 30 nye biler
+Chrome genstartet
+Side 9 - 29 nye biler
+Chrome genstartet
+Alle søgeresultatsider gennemgået
+Bil 1 - LW Biler - CVR: 28692706 
+Chrome genstartet
+Bil 2 - LW Biler - CVR: 28692706 
+[2026-12-08 14:48:28] [warning] got non-close frame while closing
+Chrome genstartet
+Bil 3 - Niels Johannesen Automobiler - CVR: 33067607 
+Chrome genstartet
+Bil 4 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Chrome genstartet
+Bil 5 - NELTOFT GRUPPEN.DK - CVR: 17158643 
+[2026-12-08 14:49:09] [warning] got non-close frame while closing
+Chrome genstartet
+Bil 6 - Erik Maibom A/S - CVR: 27211615 
+Chrome genstartet
+Bil 7 - Auto World - CVR: 39240157 
+Chrome genstartet
+Bil 8 - Kraft Biler A/S - CVR: 28859309 
+Chrome genstartet
+Bil 9 - JNR BILER - CVR: 35427899 
+[2026-12-08 14:50:04] [warning] got non-close frame while closing
+Start: 2026-12-08 14:54:19 UTC
+Side 1 - 30 nye biler
+Side 2 - 30 nye biler
+Side 3 - 30 nye biler
+Side 4 - 30 nye biler
+Side 5 - 30 nye biler
+Side 6 - 30 nye biler
+Side 7 - 30 nye biler
+Side 8 - 30 nye biler
+Side 9 - 29 nye biler
+Alle søgeresultatsider gennemgået
+Bil 1 - LW Biler - CVR: 28692706 
+Bil 2 - LW Biler - CVR: 28692706 
+Bil 3 - Niels Johannesen Automobiler - CVR: 33067607 
+Bil 4 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 5 - NELTOFT GRUPPEN.DK - CVR: 17158643 
+Bil 6 - Erik Maibom A/S - CVR: 27211615 
+Bil 7 - Auto World - CVR: 39240157 
+Bil 8 - Kraft Biler A/S - CVR: 28859309 
+Bil 9 - JNR BILER - CVR: 35427899 
+Bil 10 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 11 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 12 - AUTOONE ApS - CVR: 38043064 
+Bil 13 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 14 - Smart Autohus ApS - CVR: 44762315 
+Bil 15 - MP Biler ApS - CVR: 36543604 
+Bil 16 - Top Biler ApS - CVR: 43270435 
+Bil 17 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 18 - Tumlinghøj Auto - CVR: 35388850 
+Bil 19 - Andersen Biler A/S - Herlev - CVR: 17694707 
+Bil 20 - Auto 85 - CVR: 14851739 
+Bil 21 - Byens Auto - CVR: 30151976 
+Bil 22 - NA - CVR: NA 
+Bil 23 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 24 - Carplace A/S - CVR: 38320386 
+Bil 25 - Frimann Hansen Automobiler – Slagelse - CVR: 21239240 
+Bil 26 - NA - CVR: NA 
+Bil 27 - JRL Biler ApS - CVR: 43207997 
+Bil 28 - JNR BILER - CVR: 35427899 
+Bil 29 - Vestergaard Biler ApS - CVR: 45379442 
+Bil 30 - Lønquist Auto Aps - CVR: 38184393 
+Chrome genstartet efter bil 30 
+Bil 31 - Jens Fisker Automobiler A/S - CVR: 30546849 
+Bil 32 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 33 - LILLEBÆLT AUTO - CVR: 21994154 
+Bil 34 - Landsbyens Auto - CVR: 29104883 
+Bil 35 - Linderoth A/S - CVR: 27343198 
+Bil 36 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 37 - MDcars ApS - CVR: 40379991 
+Bil 38 - Langsø Biler Silkeborg Aps - CVR: 42113883 
+Bil 39 - HC Auto A/S - CVR: 29620989 
+Bil 40 - J.O. AUTO ApS - CVR: 31776929 
+Bil 41 - Erik Maibom A/S - CVR: 27211615 
+Bil 42 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 43 - Mr. Cars ApS - CVR: 44848481 
+Bil 44 - Henrik Wessel A/S, Kgs. Lyngby - CVR: 33386222 
+Bil 45 - Sjællands Automægler - CVR: 28894376 
+Bil 46 - Molges Biler - CVR: 46589289 
+Bil 47 - BM Biler - CVR: 39255952 
+Bil 48 - BM Biler - CVR: 39255952 
+Bil 49 - BM Biler - CVR: 39255952 
+Bil 50 - AU2 CPH ApS - CVR: 38758667 
+Bil 51 - Jens Fisker Automobiler A/S - CVR: 30546849 
+Bil 52 - Autoforumaabenraa A/S - CVR: 41805250 
+Bil 53 - HC Auto A/S - CVR: 29620989 
+Bil 54 - Lønquist Auto Aps - CVR: 38184393 
+Bil 55 - Allans Automobiler ApS - CVR: 45347257 
+Bil 56 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 57 - Børge Hansen Automobiler A/S - CVR: 20137282 
+Bil 58 - Top Biler ApS - CVR: 43270435 
+Bil 59 - Østergaard Automobiler ApS - CVR: 10130115 
+Bil 60 - Frimann Hansen Automobiler – Slagelse - CVR: 21239240 
+Chrome genstartet efter bil 60 
+Bil 61 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 62 - Bilhuset Hvidovre - CVR: 46618149 
+Bil 63 - Lyngerup Biler - CVR: 13413932 
+Bil 64 - City Car Group Aps. - CVR: 40711864 
+Bil 65 - Erik Maibom A/S - CVR: 27211615 
+Bil 66 - MP Biler ApS - CVR: 36543604 
+Bil 67 - MP Biler ApS - CVR: 36543604 
+Bil 68 - Nordic Bilcenter ApS - CVR: 44645882 
+Bil 69 - Rørbæk Biler A/S, Frederikshavn - CVR: 28324537 
+Bil 70 - Andersen & Martini A/S - Tåstrup - CVR: 35037209 
+Bil 71 - Bilnord - CVR: 26793033 
+Bil 72 - Bilhuset Køge A/S - CVR: 31857309 
+Bil 73 - JNR BILER - CVR: 35427899 
+Bil 74 - Bischoff Biler - CVR: 40411054 
+Bil 75 - AUTOLANDET - CVR: 33770529 
+Bil 76 - Lønquist Auto Aps - CVR: 38184393 
+Bil 77 - Ring Biler ApS - CVR: 18673339 
+Bil 78 - Færges Autohandel - CVR: 17328190 
+Bil 79 - MP Biler ApS - CVR: 36543604 
+Bil 80 - Frimann Hansen Automobiler A/S - CVR: 21239240 
+Bil 81 - MP Biler ApS - CVR: 36543604 
+Bil 82 - P. Christensen A/S, Stellantis Kolding - CVR: 80493215 
+Bil 83 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 84 - KeyCars I/S - CVR: 45446514 
+Bil 85 - Molges Biler - CVR: 46589289 
+Bil 86 - Færges Autohandel - CVR: 17328190 
+Bil 87 - Kofoed & Thomsen A/S - CVR: 33975112 
+Bil 88 - JRL Biler ApS - CVR: 43207997 
+Bil 89 - City Car Group Aps. - CVR: 40711864 
+Bil 90 - Poul Munk A/S - CVR: 13118205 
+Chrome genstartet efter bil 90 
+Bil 91 - Poul Munk A/S - CVR: 13118205 
+Bil 92 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 93 - BILBOEL A/S - CVR: 42534188 
+Bil 94 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 95 - Henrik Wessel A/S, Amager - CVR: 81727511 
+Bil 96 - Autohandelsselskabet Aps - CVR: 32774067 
+Bil 97 - C.A. Larsen Automobiler A/S Viby J - CVR: 28320566 
+Bil 98 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 99 - JNR BILER - CVR: 35427899 
+Bil 100 - KeyCars I/S - CVR: 45446514 
+Bil 101 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 102 - JNR BILER - CVR: 35427899 
+Bil 103 - K2 Biler ApS. - CVR: 41457635 
+Bil 104 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 105 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 106 - TAGE THOMSEN A/S - CVR: 72450728 
+Bil 107 - Jørs Biler, Næstved - CVR: 10044758 
+Bil 108 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 109 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 110 - Bo Kjeldsmark Automobiler A/S - CVR: 49722516 
+Bil 111 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 112 - Sørby Autocenter ApS - CVR: 44924498 
+Bil 113 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 114 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 115 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 116 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 117 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 118 - J.O. AUTO ApS - CVR: 31776929 
+Bil 119 - Bilhuset Hvidovre - CVR: 46618149 
+Bil 120 - O&M Bilsalg ApS - CVR: 45688593 
+Chrome genstartet efter bil 120 
+Bil 121 - Rørbæk Biler A/S, Frederikshavn - CVR: 28324537 
+Bil 122 - NELTOFT GRUPPEN.DK - CVR: 17158643 
+Bil 123 - Tectyl Center & Automobiler ApS - CVR: 46031865 
+Bil 124 - Henrik Wessel A/S, Kgs. Lyngby - CVR: 33386222 
+Bil 125 - BILBOEL A/S - CVR: 42534188 
+Bil 126 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 127 - MAX DUE A/S - Slagelse - CVR: 81813418 
+Bil 128 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 129 - Lyngerup Biler - CVR: 13413932 
+Bil 130 - Deigaard Automobiler - CVR: 31964393 
+Bil 131 - Brdr´s Auto Taastrup ApS - CVR: 34897085 
+Bil 132 - Kjellerup Biler ApS - CVR: 38120328 
+Bil 133 - Au2vest Bilsalg - CVR: 37874299 
+Bil 134 - AO Auto - CVR: 44884038 
+Bil 135 - MP Biler Slagelse ApS - CVR: 41134712 
+Bil 136 - NA - CVR: NA 
+Bil 137 - KvaliBiler ApS - CVR: 44831945 
+Bil 138 - NA - CVR: NA 
+Bil 139 - NA - CVR: NA 
+Bil 140 - Taastrup Bilsalg ApS - CVR: 41420472 
+Bil 141 - Jørs Biler, Næstved - CVR: 10044758 
+Bil 142 - Ring Biler ApS - CVR: 18673339 
+Bil 143 - Skibby Automester - CVR: 18501384 
+Bil 144 - NA - CVR: NA 
+Bil 145 - JH BILER APS - CVR: 42255920 
+Bil 146 - Holmens Automobiler - CVR: 41065370 
+Bil 147 - Henrik Wessel A/S, Amager - CVR: 81727511 
+Bil 148 - Bork Autoservice - CVR: 20048700 
+Bil 149 - Aksel.nu ApS - CVR: 44057778 
+Bil 150 - Bjarne Nielsen A/S - Viborg - CVR: 25813510 
+Chrome genstartet efter bil 150 
+Bil 151 - Kinnerup Auto Kommission - CVR: 34881995 
+Bil 152 - Juniors auto - CVR: 38666525 
+Bil 153 - NA - CVR: NA 
+Bil 154 - Starmark Engros - CVR: 25905504 
+Bil 155 - Lynbiler ApS - CVR: 46073398 
+Bil 156 - Premium Biler ApS - CVR: 41382074 
+Bil 157 - C.A. Larsen Automobiler A/S Haarby - CVR: 28320566 
+Bil 158 - NA - CVR: NA 
+Bil 159 - NA - CVR: NA 
+Bil 160 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 161 - NA - CVR: NA 
+Bil 162 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 163 - Arne Holm ApS - CVR: 27311954 
+Bil 164 - NA - CVR: NA 
+Bil 165 - Carcentersilkeborg ApS - CVR: 46367855 
+Bil 166 - 3tow Biler - CVR: 18122839 
+Bil 167 - NA - CVR: NA 
+Bil 168 - Smart Autohus ApS - CVR: 44762315 
+Bil 169 - Asbjørn Biler - CVR: 38494457 
+Bil 170 - Nettobil ApS - CVR: 42810541 
+Bil 171 - Starmark Engros - CVR: 25905504 
+Bil 172 - NA - CVR: NA 
+Bil 173 - NA - CVR: NA 
+Bil 174 - C.A. Larsen Automobiler A/S Odense - CVR: 28320566 
+Bil 175 - NA - CVR: NA 
+Bil 176 - Bilhuset Roskilde - CVR: 44736896 
+Bil 177 - NA - CVR: NA 
+Bil 178 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 179 - NA - CVR: NA 
+Bil 180 - Hvidovre Biler - CVR: 36269332 
+Chrome genstartet efter bil 180 
+Bil 181 - Bilhuset Roskilde - CVR: 44736896 
+Bil 182 - C.A. Larsen Automobiler A/S Haarby - CVR: 28320566 
+Bil 183 - NA - CVR: NA 
+Bil 184 - NA - CVR: NA 
+Bil 185 - NA - CVR: NA 
+Bil 186 - Steff's Biler - CVR: 17267507 
+Bil 187 - Leasingklubben ApS - CVR: 46189515 
+Bil 188 - Hammershøj Biler - CVR: 44010038 
+Bil 189 - NA - CVR: NA 
+Bil 190 - Smart Autohus ApS - CVR: 44762315 
+Bil 191 - AUTOTORVET.DK ApS - CVR: 35142126 
+Bil 192 - 3tow Biler - CVR: 18122839 
+Bil 193 - NA - CVR: NA 
+Bil 194 - C.A. Larsen Automobiler A/S Haarby - CVR: 28320566 
+Bil 195 - Au2place - CVR: 38699504 
+Bil 196 - NA - CVR: NA 
+Bil 197 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 198 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 199 - NA - CVR: NA 
+Bil 200 - Besa Biler ApS - CVR: 46262344 
+Bil 201 - MIDTJYSK BILSALG A/S - CVR: 36928425 
+Bil 202 - Smart Autohus ApS - CVR: 44762315 
+Bil 203 - NA - CVR: NA 
+Bil 204 - Langes Biler Aps - CVR: 32146252 
+Bil 205 - Kinnerup Auto Kommision A/S - CVR: 34881995 
+Bil 206 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 207 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 208 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 209 - Stig Rasmussen AutomobilerA/S - CVR: 27227260 
+Bil 210 - Ilbro Auto A/S - CVR: 13054894 
+Chrome genstartet efter bil 210 
+Bil 211 - Holmens Automobiler - CVR: 41065370 
+Bil 212 - Damtop Biler ApS - CVR: 40814620 
+Bil 213 - AO Auto - CVR: 44884038 
+Bil 214 - AO Auto - CVR: 44884038 
+Bil 215 - Autoservice Køge Aps - CVR: 33946163 
+Bil 216 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 217 - SBN Biler Aps - CVR: 39795930 
+Bil 218 - C.A. Larsen Automobiler A/S Svendborg - CVR: 28320566 
+Bil 219 - Vejlebo & Larsen ApS - CVR: 13724032 
+Bil 220 - Vemmelev Auto ApS - CVR: 39712156 
+Bil 221 - C.A. Larsen Automobiler A/S Odense - CVR: 28320566 
+Bil 222 - Den Franske Autospecialist ApS - CVR: 27194761 
+Bil 223 - NA - CVR: NA 
+Bil 224 - AL CARS ApS - CVR: 26082978 
+Bil 225 - Nettobil ApS - CVR: 42810541 
+Bil 226 - HLT Service - CVR: 27926819 
+Bil 227 - Autocentralen Støvring ApS - CVR: 42496405 
+Bil 228 - MDK Biler Holbæk - CVR: 41214333 
+Bil 229 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 230 - C.A. Larsen Automobiler A/S Odense - CVR: 28320566 
+Bil 231 - Autohuset Herning - CVR: 26407656 
+Bil 232 - NA - CVR: NA 
+Bil 233 - NA - CVR: NA 
+Bil 234 - NA - CVR: NA 
+Bil 235 - NA - CVR: NA 
+Bil 236 - Autohuset Herning - CVR: 26407656 
+Bil 237 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 238 - JH BILER APS - CVR: 42255920 
+Bil 239 - EB Auto - CVR: 26330289 
+Bil 240 - MDK Biler Holbæk - CVR: 41214333 
+Chrome genstartet efter bil 240 
+Bil 241 - Silkeborg Automobiler - CVR: 38105647 
+Bil 242 - C.A. Larsen Automobiler A/S Haarby - CVR: 28320566 
+Bil 243 - Thisted Auto & Skadecenter - CVR: 21519677 
+Bil 244 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 245 - Aaby Biler - CVR: 30400224 
+Bil 246 - Vejlebo & Larsen ApS - CVR: 13724032 
+Bil 247 - C.A. Larsen Automobiler A/S Odense - CVR: 28320566 
+Bil 248 - C.C Autohus ApS - CVR: 36944234 
+Bil 249 - Ks Bilcenter ApS. - CVR: 44501155 
+Bil 250 - Autohuset Lindberg Aps - CVR: 41989637 
+Bil 251 - Nordsjællands Bilhus A/S - CVR: 30910737 
+Bil 252 - NA - CVR: NA 
+Bil 253 - NA - CVR: NA 
+Bil 254 - BS Biler ApS - CVR: 36035188 
+Bil 255 - Absolute Trucks A/S - CVR: 37107638 
+Bil 256 - Absolute Trucks A/S - CVR: 37107638 
+Bil 257 - A.S Biler - CVR: 29932441 
+Bil 258 - Kinnerup Auto Kommision A/S - CVR: 34881995 
+Bil 259 - NA - CVR: NA 
+Bil 260 - Bilhuset Ronald Carlsen Odense A/S - CVR: 87554716 
+Bil 261 - PM BILER ApS - CVR: 45891674 
+Bil 262 - N.E.H BILER ApS. - CVR: 42261408 
+Bil 263 - Sølyst Biler ApS - CVR: 40047190 
+Bil 264 - Kinnerup Auto Kommision A/S - CVR: 34881995 
+Bil 265 - C.A. Larsen Automobiler A/S Odense - CVR: 28320566 
+Bil 266 - NA - CVR: NA 
+Bil 267 - Autohuset Gladsaxe - CVR: 27224237 
+Bil 268 - G. Bech Hansen A/S - CVR: 30098315 
+Bil 269 - Leif Bording Biler - CVR: 69596916 
+Antal Peugeot 208: 269 
+Forhandlere fundet: 235 
+CVR-numre fundet: 235 
     biler dubletter 
-       30         0 
-[1] "2026-12-03 09:00:02 UTC"
-     carid         model pris_dkk
-1  7061693 Tesla Model Y   239900
-3  7071136 Tesla Model Y   249900
-5  7061617 Tesla Model 3   184900
-7  7061574 Tesla Model Y   249900
-8  7070945 Tesla Model Y   269000
-9  7070942 Tesla Model Y   249900
-10 7070880 Tesla Model 3   209750
-14 7070785 Tesla Model Y   219900
-15 7070766 Tesla Model 3   299900
-17 7070724 Tesla Model Y   299500
-19 7066938 Tesla Model 3   219900
-24 7070641 Tesla Model 3   200000
-[1] 30
+      269         0 
+[1] "2026-12-08 14:54:20 UTC"
+[1] carid    model    pris_dkk
+<0 rows> (or 0-length row.names)
+Nye prisobservationer: 1 
+Biler markeret som solgt: 1 
   biler_i_alt ikke_solgte solgte
-1         697         692      5
+1         270         269      1
   prisobservationer
-1               881
-Afsluttet: 2026-12-03 09:08:17 UTC
+1               271
+Afsluttet: 2026-12-08 16:07:56 UTC

@@ -1,8 +1,6 @@
 # ------------------------------------------------------------
 # TRIN 1 - INDLÆS DEN SIMULEREDE KØRSEL
 # ------------------------------------------------------------
-
-# TRIN 1 - INDLÆS DEN SIMULEREDE KØRSEL
 library(DBI)
 library(RMariaDB)
 
@@ -16,10 +14,10 @@ wc <- dbConnect(
   dbname = "Biler"
 )
 
+# Indlæs de nye scrapingdata
+koersel2 <- readRDS("Peugeot_208_Bilbasen.rds")
 
-koersel2 <- readRDS("OLA4_Tesla_Bilbasen_ENKEL.rds")
-
-# Brug de priser, vi har ændret i den nye fil
+# Konverter priser til numeriske værdier
 koersel2$pris_dkk <- as.numeric(koersel2$pris)
 
 # Omdan registreringsmåned til en dato
@@ -44,7 +42,7 @@ print(c(
 print(unique(koersel2$scrapedate))
 
 # ------------------------------------------------------------
-# TRIN 2 - HENT DEN FØRSTE KØRSEL FRA DATABASEN
+# TRIN 2 - HENT EKSISTERENDE BILER FRA DATABASEN
 # ------------------------------------------------------------
 
 # Hent alle eksisterende bil-ID'er
@@ -60,39 +58,40 @@ nyeBiler <- koersel2[
 
 print(nyeBiler[c("carid", "model", "pris_dkk")])
 
-
 # ------------------------------------------------------------
-# TRIN 4 - FIND BILER MED ÆNDRET PRIS
+# TRIN 4 - FIND NYE OG ÆNDREDE PRISER
 # ------------------------------------------------------------
 
-# TRIN 4 - KLARGOER ALLE PRISOBSERVATIONER
+# Hent den senest registrerede pris for hver bil
+senestePriser <- dbGetQuery(wc, "
+SELECT p.carid, p.pris_dkk
+FROM prishistorik p
+JOIN (
+  SELECT carid, MAX(scrapedate) AS scrapedate
+  FROM prishistorik
+  GROUP BY carid
+) s
+ON p.carid = s.carid
+AND p.scrapedate = s.scrapedate
+")
 
-nyePriser <- koersel2[c(
-  "carid",
-  "scrapedate",
-  "pris_dkk"
-)]
-
-print(nrow(nyePriser))
-
-# Hent allerede registrerede bil-ID'er for samme tidspunkt
-eksisterendePriser <- dbGetQuery(
-  wc,
-  "SELECT carid FROM prishistorik WHERE scrapedate = ?",
-  params = list(format(
-    koersel2$scrapedate[1],
-    "%Y-%m-%d %H:%M:%S",
-    tz = "UTC"
-  ))
-)
-
-# Fjern allerede registrerede observationer
-nyePriser <- nyePriser[
-  !(nyePriser$carid %in% eksisterendePriser$carid),
+# Find den tidligere pris for hver bil
+tidligerePris <- senestePriser$pris_dkk[
+  match(koersel2$carid, senestePriser$carid)
 ]
 
+# Udvælg nye biler og biler med ændret pris
+nyePriser <- koersel2[
+  !is.na(koersel2$pris_dkk) &
+  (is.na(tidligerePris) |
+  koersel2$pris_dkk != tidligerePris),
+  c("carid", "scrapedate", "pris_dkk")
+]
+
+cat("Nye prisobservationer:", nrow(nyePriser), "\n")
+
 # ------------------------------------------------------------
-# TRIN 8 - KLARGØR NYE BILER OG PRISOBSERVATIONER
+# TRIN 8 - KLARGØR NYE BILER OG FORHANDLERE
 # ------------------------------------------------------------
 
 # Hent eksisterende forhandlere
@@ -127,49 +126,85 @@ nyeBilerTilSQL <- nyeBiler[c(
 names(nyeBilerTilSQL)[7] <- "forhandler_id"
 
 
-
 # ------------------------------------------------------------
 # TRIN 9 - GEM ÆNDRINGERNE I DATABASEN
 # ------------------------------------------------------------
 
 # Gem ændringerne samlet.
-# Hvis noget fejler, bliver ændringerne i denne blok rullet tilbage.
+# Hvis noget fejler, rulles ændringerne tilbage.
+
 dbWithTransaction(wc, {
 
-  # Indsaet nye forhandlere
+  # Indsæt nye forhandlere
   if (nrow(nyeForhandlere) > 0) {
     dbAppendTable(wc, "forhandlere", nyeForhandlere)
   }
 
-  # Indsaet nye biler
+  # Indsæt nye biler
   if (nrow(nyeBilerTilSQL) > 0) {
     dbAppendTable(wc, "biler", nyeBilerTilSQL)
   }
 
-  # Indsaet alle prisobservationer
+  # Opdatér manglende forhandlerreferencer
+  for (i in which(!is.na(koersel2$cvr))) {
+
+    dbExecute(
+      wc,
+      "UPDATE biler
+       SET forhandler_id = ?
+       WHERE carid = ?
+       AND forhandler_id IS NULL",
+      params = list(koersel2$cvr[i], koersel2$carid[i])
+    )
+
+  }
+
+  # Indsæt nye og ændrede priser
   if (nrow(nyePriser) > 0) {
     dbAppendTable(wc, "prishistorik", nyePriser)
   }
 
+  # Nulstil salgsstatus
+  dbExecute(wc, "UPDATE biler SET sold = FALSE")
+
+  # Find biler, der ikke længere annonceres
+  solgteBiler <- koersel1$carid[
+    !(koersel1$carid %in% koersel2$carid)
+  ]
+
+  # Markér bilerne som solgte
+  for (id in solgteBiler) {
+
+    dbExecute(
+      wc,
+      "UPDATE biler SET sold = TRUE WHERE carid = ?",
+      params = list(id)
+    )
+
+  }
+
+  cat("Biler markeret som solgt:", length(solgteBiler), "\n")
+
 })
+
 
 # ------------------------------------------------------------
 # TRIN 10 - KONTROLLÉR RESULTATET
 # ------------------------------------------------------------
 
 query <- "
-select
-  count(*) as biler_i_alt,
-  sum(sold = false) as ikke_solgte,
-  sum(sold = true) as solgte
-from biler
+SELECT
+  COUNT(*) AS biler_i_alt,
+  SUM(sold = FALSE) AS ikke_solgte,
+  SUM(sold = TRUE) AS solgte
+FROM biler
 "
 
 print(dbGetQuery(wc, query))
 
 query <- "
-select count(*) as prisobservationer
-from prishistorik
+SELECT COUNT(*) AS prisobservationer
+FROM prishistorik
 "
 
 print(dbGetQuery(wc, query))

@@ -18,14 +18,13 @@ library(rvest)
 # ------------------------------------------------------------
 # TRIN 2 - INDSTILLINGER
 # ------------------------------------------------------------
+
 baseurl <- paste0(
-  "https://www.bilbasen.dk/brugt/bil/tesla",
-  "?includeengroscvr=true&includeleasing=false"
+  "https://www.bilbasen.dk/brugt/bil/peugeot/208",
+  "?fuel=1&includeengroscvr=true&includeleasing=false"
 )
 
-antal_sider <- 1      # Test på 1 side
-antal_detaljer <- 30   # Åbn alle annoncer på den første sidde
-fil <- "OLA4_Tesla_Bilbasen_ENKEL.rds"
+fil <- "Peugeot_208_Bilbasen.rds"
 
 # Start med en tom dataframe ved hver kørsel
 biler <- data.frame()
@@ -36,41 +35,77 @@ koerselstid <- Sys.time()
 # Start browser
 b <- ChromoteSession$new()
 
+# Maksimal ventetid på svar fra Chrome
+b$default_timeout <- 60
+
 
 # ------------------------------------------------------------
 # TRIN 3 - HENT BILER FRA SØGERESULTATER
 # ------------------------------------------------------------
-for (i in seq_len(antal_sider)) {
-  
+
+i <- 1
+
+while (TRUE) {
+
   nye_biler <- tryCatch({
-    
+
     # Lav sidens adresse
     url <- paste0(baseurl, "&page=", i)
-    
+
     # Åbn siden og hent HTML
     b$Page$navigate(url = url)
-    Sys.sleep(5)
-    
+
+    Sys.sleep(10)
+
     html <- b$Runtime$evaluate(
       "document.documentElement.outerHTML",
       returnByValue = TRUE
     )$result$value
-    
+
     side <- read_html(html)
-    
+
+    # Find det samlede antal søgeresultatsider
+    sidetekst <- html_text2(side)
+
+    fund <- regexpr("Side [0-9]+ af [0-9]+", sidetekst)
+
+    if (fund[1] == -1) {
+      stop("Kunne ikke finde antal søgeresultatsider")
+    }
+
+    sidetal <- regmatches(sidetekst, fund)
+
+    antal_sider <- as.integer(sub(".* af ", "", sidetal))
+
+    # Stop, hvis sidste side er passeret
+    if (i > antal_sider) {
+      cat("Alle søgeresultatsider gennemgået\n")
+      break
+    }
+
+    # Kontrollér aktuelt sidetal
+    aktuel_side <- as.integer(
+      sub(" af .*", "", sub("Side ", "", sidetal))
+    )
+
+    if (aktuel_side != i) {
+      stop("Forkert søgeresultatside indlæst")
+    }
+
     # Find alle bilannoncer på denne side
     annoncer <- html_elements(
       side, "article[data-e2e='search-result-card']"
     )
-    
+
+    # Stop ved en uventet indlæsningsfejl
     if (length(annoncer) == 0) {
       stop("Ingen bilannoncer fundet")
     }
-    
-    
-    # --------------------------------------------------------
-    # TRIN 4 - ID OG LINK
-    # --------------------------------------------------------
+
+
+# --------------------------------------------------------
+# TRIN 4 - ID OG LINK
+# --------------------------------------------------------
     link <- html_attr(
       html_element(annoncer, "a[data-e2e='search-result-link']"),
       "href"
@@ -86,21 +121,19 @@ for (i in seq_len(antal_sider)) {
     carid <- sub(".*/", "", sub("\\?.*$", "", link))
     carid[!grepl("^[0-9]+$", carid)] <- NA_character_
     
+# --------------------------------------------------------
+# TRIN 5 - MÆRKE OG MODEL
+# --------------------------------------------------------
+model_tekst <- html_text2(
+  html_element(annoncer, "div[class*='Listing_makeModel__']")
+)
+
+# Første linje indeholder typisk f.eks. "Peugeot 208"
+model <- trimws(sub("\\n.*$", "", model_tekst))    
     
-    # --------------------------------------------------------
-    # TRIN 5 - MÆRKE OG MODEL
-    # --------------------------------------------------------
-    model_tekst <- html_text2(
-      html_element(annoncer, "div[class*='Listing_makeModel__']")
-    )
-    
-    # Første linje indeholder typisk f.eks. "Tesla Model 3"
-    model <- trimws(sub("\\n.*$", "", model_tekst))
-    
-    
-    # --------------------------------------------------------
-    # TRIN 6 - PRIS
-    # --------------------------------------------------------
+# --------------------------------------------------------
+# TRIN 6 - PRIS
+# --------------------------------------------------------
     pris_tekst <- html_text2(
       html_element(annoncer, "div[class*='Listing_price__'] h3")
     )
@@ -109,9 +142,9 @@ for (i in seq_len(antal_sider)) {
     pris <- as.numeric(gsub("[^0-9]", "", pris_tekst))
     
     
-    # --------------------------------------------------------
-    # TRIN 7 - REGISTRERING OG KILOMETER
-    # --------------------------------------------------------
+# --------------------------------------------------------
+# TRIN 7 - REGISTRERING OG KILOMETER
+# --------------------------------------------------------
     detaljer <- html_text2(
       html_element(annoncer, "div[class*='Listing_details__']")
     )
@@ -141,21 +174,22 @@ for (i in seq_len(antal_sider)) {
     km <- as.numeric(gsub("[^0-9]", "", km_tekst))
     
     
-    # --------------------------------------------------------
-    # TRIN 8 - PLACERING PÅ SØGERESULTATSIDEN
-    # --------------------------------------------------------
-    # OBS: Siden viser ofte by/område, ikke fuld adresse.
+ # --------------------------------------------------------
+ # TRIN 8 - PLACERING PÅ SØGERESULTATSIDEN
+ # --------------------------------------------------------
+ # OBS: Siden viser ofte by/område, ikke fuld adresse.
     adresse <- html_text2(
       html_element(annoncer, "div[class*='Listing_location__']")
     )
     
     
-    # --------------------------------------------------------
-    # TRIN 9 - SAML SIDENS BILER
-    # --------------------------------------------------------
+# --------------------------------------------------------
+# TRIN 9 - SAML SIDENS BILER
+# --------------------------------------------------------
+
     data.frame(
       carid = carid,
-      maerke = "Tesla",
+      maerke = "Peugeot",
       model = model,
       pris = pris,
       valuta = "DKK",
@@ -169,127 +203,173 @@ for (i in seq_len(antal_sider)) {
       scrapedate = koerselstid,
       stringsAsFactors = FALSE
     )
-    
+
   }, error = function(e) {
-    cat("Fejl på side", i, ":", conditionMessage(e), "\n")
-    NULL
+
+    stop("Fejl på side ", i, ": ", conditionMessage(e))
+
   })
-  
-  # Gå videre, hvis siden fejlede
-  if (is.null(nye_biler)) next
-  
-  # Tilføj sidens biler til resten
+
+  # Fjern biler med manglende ID
+  nye_biler <- nye_biler[!is.na(nye_biler$carid), ]
+
+  # Stop ved manglende gyldige bil-ID'er
+  if (nrow(nye_biler) == 0) {
+    stop("Ingen gyldige bil-ID'er fundet")
+  }
+
+  # Fjern biler, der allerede er indsamlet
+  nye_biler <- nye_biler[
+    !(nye_biler$carid %in% biler$carid), ]
+
+  # Stop, hvis der ikke findes flere nye biler
+  if (nrow(nye_biler) == 0) break
+
+  # Tilføj sidens biler
   biler <- rbind(biler, nye_biler)
-  
-  # Fjern biler med manglende ID og dubletter
-  biler <- biler[!is.na(biler$carid), ]
+
+  # Fjern dubletter
   biler <- biler[!duplicated(biler$carid), ]
+
   rownames(biler) <- NULL
-  
-  # Gem efter hver side - så vi ikke mister arbejdet
+
+  # Gem efter hver side
   saveRDS(biler, fil)
-  
-  cat("Side", i, "-", nrow(nye_biler), "biler\n")
+
+  cat("Side", i, "-", nrow(nye_biler), "nye biler\n")
+
   Sys.sleep(2)
+
+  # Fortsæt til næste side
+  i <- i + 1
+
 }
 
 if (nrow(biler) == 0) stop("Ingen biler blev gemt")
 
 
-# ------------------------------------------------------------
-# TRIN 10 - FORHANDLERNAVN OG CVR-NUMMER
-# ------------------------------------------------------------
-# Vi åbner kun de første 3 bilannoncer som test.
-# Forhandler og CVR skal findes på bilens egen side.
+# --------------------------------------------------------
+# TRIN 10 - HENT FORHANDLEROPLYSNINGER
+# --------------------------------------------------------
 
-# Hent forhandler og CVR fra alle biler
-antal_detaljer <- min(antal_detaljer, nrow(biler))
+antal_detaljer <- nrow(biler)
 
 for (i in seq_len(antal_detaljer)) {
-  
-  # Spring over biler, der allerede er undersøgt
+
   if (isTRUE(biler$kontrolleret[i])) next
-  
+
   resultat <- tryCatch({
-    
+
     b$Page$navigate(url = biler$link[i])
+
     Sys.sleep(10)
-    
+
     html <- b$Runtime$evaluate(
       "document.documentElement.outerHTML",
       returnByValue = TRUE
     )$result$value
-    
+
     side <- read_html(html)
-    
+
     # Området med forhandleroplysninger
     boks <- html_element(
       side, "[data-e2e='vip-section-dealer-info']"
     )
-    
+
     if (inherits(boks, "xml_missing")) {
+
       # Kan være privat sælger eller manglende oplysninger
       list(fornavn = NA_character_, cvrnr = NA_character_)
+
     } else {
-      
+
       # Find forhandlernavn (h2)
       navn <- html_text2(html_element(boks, "h2"))
+
       if (is.na(navn) || !nzchar(trimws(navn))) {
         navn <- NA_character_
       }
-      
-      # Find CVR, hvis 8 cifre står efter "CVR-nr."
+
+      # Find CVR-nummer
       tekst <- html_text2(boks)
+
       fund <- regexpr(
         "CVR[[:space:]-]*(nr\\.?|nummer)?[[:space:]:.]*[0-9]{8}\\b",
         tekst, perl = TRUE, ignore.case = TRUE
       )
-      
+
       cvrnr <- NA_character_
+
       if (fund[1] > 0) {
         cvrnr <- gsub("[^0-9]", "", regmatches(tekst, fund))
       }
-      
+
       list(fornavn = navn, cvrnr = cvrnr)
+
     }
-    
+
   }, error = function(e) {
+
     cat("Fejl ved bil", i, ":", conditionMessage(e), "\n")
+
     NULL
+
   })
-  
+
   if (!is.null(resultat)) {
+
     biler$forhandler[i] <- resultat$fornavn
     biler$cvr[i] <- resultat$cvrnr
     biler$kontrolleret[i] <- TRUE
+
     cat("Bil", i, "-", biler$forhandler[i],
         "- CVR:", biler$cvr[i], "\n")
+
   }
-  
-  # Gem efter HVER bil, så intet går tabt
+
+  # Gem efter hver bil, så intet går tabt
   saveRDS(biler, fil)
+
   Sys.sleep(2)
+
+  # Genstart Chrome efter hver 30. bil
+  if (i %% 30 == 0 && i < antal_detaljer) {
+
+    try(b$parent$close(), silent = TRUE)
+
+    b <- ChromoteSession$new()
+    b$default_timeout <- 60
+
+    cat("Chrome genstartet efter bil", i, "\n")
+
+  }
+
 }
 
 
 # ------------------------------------------------------------
 # TRIN 11 - KONTROLLÉR RESULTATET
 # ------------------------------------------------------------
-cat("Antal Teslaer:", nrow(biler), "\n")
+
+cat("Antal Peugeot 208:", nrow(biler), "\n")
+
 cat("Forhandlere fundet:", sum(!is.na(biler$forhandler)), "\n")
+
 cat("CVR-numre fundet:", sum(!is.na(biler$cvr)), "\n")
 
 colSums(is.na(biler))
+
 head(biler)
-# Luk browseren
-b$close()
+
 
 # ------------------------------------------------------------
 # TRIN 12 - GEM SOM CSV OG RDS
 # ------------------------------------------------------------
-write.csv2(biler, "OLA4_Tesla_Bilbasen_ENKEL.csv", row.names = FALSE)
+
+write.csv2(biler, "Peugeot_208_Bilbasen.csv", row.names = FALSE)
+
 saveRDS(biler, fil)
 
 # Næste gang du åbner RStudio, skal du kun skrive:
-# biler <- readRDS("OLA4_Tesla_Bilbasen_ENKEL.rds")
+# biler <- readRDS("Peugeot_208_Bilbasen.rds")
 # View(biler)
